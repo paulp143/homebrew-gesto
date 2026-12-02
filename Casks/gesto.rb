@@ -1,6 +1,6 @@
 cask "gesto" do
-  version "0.0.4"
-  sha256 "42f1ce1179037d1bdc8042d4bc00739614252e8e128d7a222c81acfb6b49dea1"
+  version "0.0.5"
+  sha256 "21b02e914b80b2a4a4bfd768cbf24a1c8bbc0b9dceb13ad7b4c85d6596ac90a9"
 
   url "https://github.com/paulp143/Gesto/releases/download/v#{version}/Gesto-#{version}.dmg"
   name "Gesto"
@@ -11,6 +11,8 @@ cask "gesto" do
     url :url
     strategy :github_latest
   end
+
+  auto_updates true
 
   depends_on macos: :sonoma
 
