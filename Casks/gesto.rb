@@ -1,6 +1,6 @@
 cask "gesto" do
-  version "0.6.0"
-  sha256 "73057e21d3ba3d69b12825d2ac20f07e4ac9f431386592307895fb5ff3474d39"
+  version "0.7.0"
+  sha256 "86dade031f72f5bbfb57170621cd3c5f5c14a6077b2014155810d5f3d7192fd1"
 
   url "https://github.com/paulp143/Gesto/releases/download/v#{version}/Gesto-#{version}.dmg"
   name "Gesto"
